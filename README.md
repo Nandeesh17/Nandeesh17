@@ -91,8 +91,9 @@ CGPA: 8.33 / 10
 
 ## 📫 Connect With Me
 
-- **Email: nandeeshrangaswamy@gmail.com
-- **GitHub: [Nandeesh17](https://github.com/Nandeesh17)
+- Email: nandeeshrangaswamy@gmail.com
+- LinkedIn: www.linkedin.com/in/nandeesh-rangaswamy-20b653320
+- GitHub: [Nandeesh17](https://github.com/Nandeesh17)
 
 ---
 
