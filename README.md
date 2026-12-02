@@ -97,4 +97,4 @@ CGPA: 8.33 / 10
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
